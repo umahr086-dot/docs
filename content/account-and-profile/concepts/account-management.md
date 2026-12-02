@@ -1,3 +1,5 @@
+content/account-and-profile/concepts/account-management.md	khlfj8847@gmail.com
+
 ---
 title: Personal account management
 intro: Learn how to manage your personal account on {% data variables.location.product_location %}.
